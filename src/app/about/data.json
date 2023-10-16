@@ -1,0 +1,87 @@
+{
+    "aboutText":"We’re an integrated marketing agency that brands hire when design and content are the figureheads & are desperate to give their customers an immersive experience of their brands. Conceived in Bangalore & offices in Singapore & UAE, we are a crew of value-led artists, designers, content creators and innovators with deep channel expertise and result-oriented execution at the centre of everything we do. Our communication services are blatant and customer-driven. We have strived to be the team that we are today - adding one expert at a time. Our integrated approach helps organisations reach their full potential. We are in constant pursuit to unlock the ingredients that make a brand desirable and impactful.",
+    "creativeSuite": [
+        {
+            "name": "Instagram",
+            "logoLink":"insta"
+        },
+        {
+            "name": "facebook",
+            "logoLink":"facebook"
+        },
+        {
+            "name": "LinkedIn",
+            "logoLink":"linkedin"
+        },
+        {
+            "name": "Google",
+            "logoLink":"google"
+        },
+        {
+            "name": "sendinblue",
+            "logoLink":"sendinblue"
+        },
+        {
+            "name": "mailchimp",
+            "logoLink":"mailchimp"
+        },
+        {
+            "name": "goodleAds",
+            "logoLink":"googleads"
+        },
+        {
+            "name": "adobe",
+            "logoLink":"adobe"
+        },
+        {
+            "name": "blender",
+            "logoLink":"blender"
+        },
+        {
+            "name": "coreldraw",
+            "logoLink":"coreldraw"
+        },
+        {
+            "name": "figma",
+            "logoLink":"figma"
+        },
+        {
+            "name": "agilecrm",
+            "logoLink":"agilecrm"
+        },
+        {
+            "name": "freshworks",
+            "logoLink":"freshworks"
+        },
+        {
+            "name": "hootsuite",
+            "logoLink":"hootsuite"
+        },
+        {
+            "name": "reactjs",
+            "logoLink":"react"
+        },
+        {
+            "name": "webflow",
+            "logoLink":"webflow"
+        },
+        {
+            "name": "wordpress",
+            "logoLink":"wordpress"
+        },
+        {
+            "name": "shopify",
+            "logoLink":"shopify"
+        },
+        {
+            "name": "html",
+            "logoLink":"html"
+        }
+    ],
+    "lips":[
+        {
+            "name":"lips",
+            "img":"lips"
+        }
+    ]
+}

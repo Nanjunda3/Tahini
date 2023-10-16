@@ -1,0 +1,147 @@
+{
+    "founder": [
+        {
+            "name": "Nipun Kejriwal",
+            "about": "Founder",
+            "llink": "www.linkedin.com/",
+            "img": "nipun",
+            "l-img": ""
+        }
+    ],
+    "uae": [
+        {
+            "name": "SANCHITA WAHI LOBO",
+            "about": "MARKETING & GROWTH HEAD",
+            "llink": "www.linkedin.com/",
+            "img": "Sanchitha",
+            "l-img": ""
+        },
+        {
+            "name": "VIKAS CHOPRA",
+            "about": "BUSINESS DEVELOPMENT",
+            "llink": "www.linkedin.com/",
+            "img": "Vikas",
+            "l-img": ""
+        }
+    ],
+    "singapore": [
+        {
+            "name": "TANIA DILSHAD",
+            "about": "MARKETING MANAGER",
+            "llink": "www.linkedin.com/",
+            "img": "Tania",
+            "limg": ""
+        },
+        {
+            "name": "WENDY LOH",
+            "about": "OFFICE MANAGER",
+            "l-link": "www.linkedin.com/",
+            "img": "Wendy",
+            "limg": ""
+        }
+    ],
+    "india": [
+        {
+            "name": "DEEPTI MEHTA",
+            "about": "CLIENT MANAGER",
+            "llink": "www.linkedin.com/",
+            "img": "Deepthi",
+            "limg": ""
+        },
+        {
+            "name": "BHAGYASHREE SURADE",
+            "about": "DIGITAL MEDIA MANAGER",
+            "llink": "www.linkedin.com/",
+            "img": "Shree",
+            "limg": ""
+        },
+        {
+            "name": "ANANYA BHASIN",
+            "about": "PERFORMANCE MARKETING",
+            "llink": "www.linkedin.com/",
+            "img": "Ananya",
+            "limg": ""
+        }
+    ],
+    "ema": [
+        {
+            "name": "RAVI PUJARI",
+            "about": "",
+            "llink": "www.linkedin.com/",
+            "img": "Ravi",
+            "limg": ""
+        },
+        {
+            "name": "PRADEEP ZILLE",
+            "about": "",
+            "llink": "www.linkedin.com/",
+            "img": "Pradeep",
+            "limg": ""
+        }
+    ],
+    "talentedPartners": [
+        {
+            "name": "SUPREETH SATHYANARAYAN",
+            "about": "CGI & VFX LEAD",
+            "llink": "www.linkedin.com/",
+            "img": "supreeth",
+            "limg": ""
+        },
+        {
+            "name": "KUNAL MATWANI",
+            "about": "WEB DEVELOPEMENT",
+            "llink": "www.linkedin.com/",
+            "img": "kunal",
+            "limg": ""
+        },
+        {
+            "name": "NIKITA AGARWAL",
+            "about": "CONTENT",
+            "llink": "www.linkedin.com/",
+            "img": "nikitha",
+            "limg": ""
+        },
+        {
+            "name": "ANUSHA SHAH",
+            "about": "DESIGNER",
+            "llink": "www.linkedin.com/",
+            "img": "anusha",
+            "limg": ""
+        },
+        {
+            "name": "HONEY JAIN",
+            "about": "DESIGNER",
+            "llink": "www.linkedin.com/",
+            "img": "honey",
+            "limg": ""
+        },
+        {
+            "name": "SARVANG SHUKLA",
+            "about": "DESIGNER",
+            "llink": "www.linkedin.com/",
+            "img": "sarvang",
+            "limg": ""
+        },
+        {
+            "name": "PRASHANTH G R",
+            "about": "DESIGNER",
+            "llink": "www.linkedin.com/",
+            "img": "prashanth",
+            "limg": ""
+        },
+        {
+            "name": "SAKSHI JAISWAL",
+            "about": "LEAD GENERATION",
+            "llink": "www.linkedin.com/",
+            "img": "sakshi",
+            "limg": ""
+        },
+        {
+            "name": "AKSHAY ANURAG",
+            "about": "LEAD GENERATION",
+            "llink": "www.linkedin.com/",
+            "img": "akshay",
+            "limg": ""
+        }
+    ]
+}

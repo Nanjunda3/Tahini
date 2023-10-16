@@ -1,0 +1,64 @@
+.homeimages {
+        height: 100%;
+        width: 100%;
+        clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 0);
+    // clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    
+    .imageContainer {
+        width: 700px;
+        height: 700px;
+        position: relative;
+    
+        img {
+            width: 100%;
+            object-fit: contain;
+        }
+    }
+    .vignette{
+        height: 23vw;
+        width: 23vw;
+        position: fixed;
+        top: 0;
+        left: 0;
+        border-radius: 1.5vw;
+        overflow: hidden;
+        img{
+            width: 200px;
+            object-fit: contain;
+        }
+    }
+}
+
+
+@media only screen and (max-width: 600px) {
+    .homeimages {
+        height: 100%;
+        width: 100%;
+        // clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 0);
+    // clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    
+    .imageContainer {
+        width: 100vw;
+        height: 400px;
+        position: relative;
+    
+        img {
+            width: 100%;
+            object-fit: contain;
+        }
+    }
+    .vignette{
+        height: 73vw;
+        width: 73vw;
+        position: fixed;
+        top: 50px;
+        left: 30px;
+        border-radius: 1.5vw;
+        overflow: hidden;
+        img{
+            width: 200px;
+            object-fit: contain;
+        }
+    }
+}
+  }

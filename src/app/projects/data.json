@@ -1,0 +1,356 @@
+[
+    {
+        "id":"0",
+        "projectname":"BRAND IDENTITY AND SOCIAL MEDIA",
+        "image":"1",
+        "details":{
+            "clientname":"Jewellery by Juhi",
+            "industry":"Jewellery",
+            "clientbrief":"New Brand Identity, Packaging Design & Social Media Marketing",
+            "finalengagement":"Design Strategy & Execution, Stationery & Collaterals printing, Social Media Management & Marketing on Facebook & Instagram, Photoshoot, Instagram Reels"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img1/1.png",
+                    "img1/2.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"1",
+        "projectname":"BRAND IDENTITY",
+        "image":"2",
+        "details":{
+            "clientname":"Aadya",
+            "industry":"CSR – Public Human Milk Bank",
+            "clientbrief":"New Brand Identity & Brochure",
+            "finalengagement":"Brand Logo & Brochure"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img2/1.png",
+                    "img2/2.png"
+                ]
+            }
+
+        ]
+    },
+    {
+        "id":"2",
+        "projectname":"BRAND IDENTITY & PACKAGING",
+        "image":"3",
+        "details":{
+            "clientname":"Karda",
+            "industry":"Beverages",
+            "clientbrief":"New Label Packaging Design, POS Materials & Social Media Post Design",
+            "finalengagement":"3 Bottles label design, Printing assistance, design for POS materials & initial social media post, 3D bottle render"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img3/1.png",
+                    "img3/2.png",
+                    "img3/3.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"3",
+        "projectname":"BRAND IDENTITY",
+        "image":"4",
+        "details":{
+            "clientname":"Arshavi by Shraddha",
+            "industry":"Fashion",
+            "clientbrief":"New Brand Identity & Packaging Design",
+            "finalengagement":"New Brand Logo, Paper Bag Design, Stationery"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img4/1.png",
+                    "img4/2.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"4",
+        "projectname":"BRAND IDENTITY",
+        "image":"5",
+        "details":{
+            "clientname":"VRKP",
+            "industry":"Steel",
+            "clientbrief":"Brand Identity,",
+            "finalengagement":"New Brand Logo, Stationery Design, Brand Manual"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img5/1.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"5",
+        "projectname":"BRANDING AND BROCHURE",
+        "image":"6",
+        "details":{
+            "clientname":"The Falcons",
+            "industry":"Media",
+            "clientbrief":"Brand Identity, New Website, Digital Strategy",
+            "finalengagement":"New Brand Logo, Stationery Design, Brand Manual, New Website Content, Digital Strategy for launch including media plan for performance marketing in UAE region"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img6/1.png",
+                    "img6/2.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"6",
+        "projectname":"MENU",
+        "image":"7",
+        "details":{
+            "clientname":"Gabbar Bistro & Bar, Singapore",
+            "industry":"F&B",
+            "clientbrief":"Menu Design, Social Media Design",
+            "finalengagement":" Designed Master Menu, Customized Menu & Post Design for Facebook & Instagram"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img7/1.png",
+                    "img7/2.png",
+                    "img7/3.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"7",
+        "projectname":"BRAND IDENTITY",
+        "image":"8",
+        "details":{
+            "clientname":"Vinworld",
+            "industry":"Healthcare",
+            "clientbrief":"New Brand Identity",
+            "finalengagement":"New Brand Logo & Stationery"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img8/1.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"8",
+        "projectname":"PACKAGING",
+        "image":"9",
+        "details":{
+            "clientname":"Syan",
+            "industry":"Automation",
+            "clientbrief":"New Packaging Design",
+            "finalengagement":"Redesigned their existing boxes"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img9/1.png",
+                    "img9/2.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"9",
+        "projectname":"BRANDING AND WEB DESIGN",
+        "image":"10",
+        "details":{
+            "clientname":"S.K.Banerji",
+            "industry":"Consulting",
+            "clientbrief":"Brand Identity, New Website ",
+            "finalengagement":"New Brand Logo, Stationery Design, Brand Manual, New Website Content, Design & Development including Bot"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img10/1.png",
+                    "img10/2.png",
+                    "img10/3.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"10",
+        "projectname":"PERFORMANCE MARKETING",
+        "image":"",
+        "details":{
+            "clientname":"",
+            "industry":"",
+            "clientbrief":"",
+            "finalengagement":"We work with industries in the following sectors of BFSI, Fantasy Games & Automobiles.  Our final engagement with our clients are lead generation on Facebook & Google"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img11/p2.png",
+                    "img11/p3.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"11",
+        "projectname":"SOCIAL MEDIA - LINKEDIN | FACEBOOK | INSTAGRAM",
+        "image":"11",
+        "details":{
+            "clientname":"Krypto Bazaar",
+            "industry":"Crypto",
+            "clientbrief":"Social Media Marketing",
+            "finalengagement":"Post Design for Instagram & Facebook"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img12/1.png",
+                    "img12/2.png",
+                    "img12/3.png",
+                    "img12/4.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"12",
+        "projectname":"SOCIAL MEDIA - LINKEDIN | FACEBOOK | INSTAGRAM",
+        "image":"11",
+        "details":{
+            "clientname":"TICE",
+            "industry":"Media",
+            "clientbrief":"LinkedIn Content Engagement",
+            "finalengagement":"Monthly LinkedIn content creation and post uploads"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img13/1.png",
+                    "img13/2.png",
+                    "img13/3.png",
+                    "img13/4.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"13",
+        "projectname":"SOCIAL MEDIA - LINKEDIN | FACEBOOK | INSTAGRAM",
+        "image":"11",
+        "details":{
+            "clientname":"Benir E-Store Office Solutions",
+            "industry":"B2B office supplies",
+            "clientbrief":"Social Media Marketing & Ad Campaigns",
+            "finalengagement":"Social Media Marketing & Management for LinkedIn, Facebook, Instagram, Lead Generation on Google & LinkedIn"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img14/1.png",
+                    "img14/2.png",
+                    "img14/3.png",
+                    "img14/4.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"14",
+        "projectname":"SOCIAL MEDIA - LINKEDIN | FACEBOOK | INSTAGRAM",
+        "image":"11",
+        "details":{
+            "clientname":"ICS – Mobile & Direct Marketing Company",
+            "industry":"Tech",
+            "clientbrief":"LinkedIn set up & marketing",
+            "finalengagement":"New Content for the company LinkedIn Page, Post Content, Design & Management"
+        },
+        "images": [
+            {
+  
+                "urls": [
+                    "img15/1.png",
+                    "img15/2.png",
+                    "img15/3.png",
+                    "img15/4.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"15",
+        "projectname":"AUGMENTED REALITY",
+        "image":"12",
+        "details":{
+            "clientname":"G20",
+            "partner":"Craftech 360",
+            "industry":"Government",
+            "clientbrief":"",
+            "finalengagement":"AR Navigation System"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img16/g20.png"
+                    
+                ]
+            }
+        ]
+    },
+    {
+        "id":"16",
+        "projectname":"INTERACTIVE DISPLAY",
+        "image":"13",
+        "details":{
+            "clientname":"Puma",
+            "partner":"Craftech 360",
+            "industry":"Atheleisure",
+            "clientbrief":"",
+            "finalengagement":"Interactive Product Display"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img17/1.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"17",
+        "projectname":"INTERACTIVE DISPLAY",
+        "image":"14",
+        "details":{
+            "clientname":"Puma",
+            "partner":"Craftech 360",
+            "industry":"Atheleisure",
+            "clientbrief":"",
+            "finalengagement":"Interactive Product Display"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img17/1.png"
+                ]
+            }
+        ]
+    }
+]
