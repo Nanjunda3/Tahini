@@ -5,6 +5,7 @@ import Lenis from "@studio-freight/lenis";
 import { useEffect, useState } from "react";
 import { useSpring } from "framer-motion";
 import Footer from "@/components/HomePage/Footer";
+import Navbar from "@/components/HomePage/Navbar";
 const homeImages = [
   {
     name: "image0",
@@ -116,6 +117,7 @@ export default function Home() {
 
   return (
     <div>
+      <Navbar />
       <main onMouseMove={mouseMove}>
         {homeImages.map(({ handle, url }, i) => {
           return (

@@ -5,6 +5,7 @@ import Image from 'next/image'
 // import LipAniamtion from '@/components/LipAnimation/LipAniamtion'
 import ContactUs from "@/components/ContatctUs";
 import Footer from '@/components/HomePage/Footer';
+import Navbar from '@/components/HomePage/Navbar';
 
 const page = () => {
     const lipsData = data.lips
@@ -12,6 +13,9 @@ const page = () => {
     const creativeSuiteData = data.creativeSuite
   return (
     <div>
+        <>
+        
+        <Navbar/>
         <div className="flex items-center justify-center mt-10 h-96 w-screen">
         {/* <Image
             src={`/images/lips.png`}
@@ -46,7 +50,7 @@ const page = () => {
         <div>
         <Footer />
         </div>
-        
+        </>
     </div>
   )
 }
