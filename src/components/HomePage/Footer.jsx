@@ -7,15 +7,15 @@ import IMGL2 from "../../../public/images/lin.png"
 const Footer = () => {
   return (
     <div className="mt-20 mb-8">
-      <h1 className="text-2xl text-center font-bold text-white">NOT SURE HOW TO GET STARTED? LET US GET YOU HERE</h1>
+      <h1 className="text-2xl text-center font-bold text-white font-[Inter]">NOT SURE HOW TO GET STARTED? LET US GET YOU HERE</h1>
       <div className="flex justify-center items-center flex-col gap-2 mt-6">
         <div className="flex justify-center items-center flex-col gap-2">
-          <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400" type="text" placeholder="NAME" />
-          <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400" type="text" placeholder="MOBILE" />
+          <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]" type="text" placeholder="NAME" />
+          <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]" type="text" placeholder="MOBILE" />
         </div>
-        <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400" type="email" placeholder="EMAIL" />
+        <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]" type="email" placeholder="EMAIL" />
         <input
-        className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400"
+        className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]"
           type="text"
           placeholder="WHAT WOULD YOU LIKE TO KNOW MORE ABOUT"
         />
