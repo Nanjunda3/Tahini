@@ -3,6 +3,8 @@ import data from './data.json'
 import Image from 'next/image'
 // import ContactUs from '../../components/ContactUs/ContactUs'
 // import LipAniamtion from '@/components/LipAnimation/LipAniamtion'
+import ContactUs from "@/components/ContatctUs";
+import Footer from '@/components/HomePage/Footer';
 
 const page = () => {
     const lipsData = data.lips
@@ -30,7 +32,7 @@ const page = () => {
                     <div className='justify-center items-center flex w-[50px]'>
                         <Image 
                         alt={item.name}
-                        src={`/images/${item.logoLink}.png`}
+                        src={`/images/socialdp/${item.logoLink}.png`}
                         width={50}
                         height={50}
                         />
@@ -39,7 +41,10 @@ const page = () => {
             </div>
         </div>
         <div className='w-screen flex items-center justify-center'>
-            {/* <ContactUs /> */}
+            <ContactUs />
+        </div>
+        <div>
+        <Footer />
         </div>
         
     </div>

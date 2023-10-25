@@ -6,6 +6,7 @@ import Link from "next/link";
 // import DPImages from "@/public/images/IMG";
 // import { irish_grover } from "../fonts";
 
+
 const page = () => {
   const founderData = data.founder;
   const uaeData = data.uae;
