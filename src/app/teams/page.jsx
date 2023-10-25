@@ -40,7 +40,7 @@ const page = () => {
             // <Link href={item.llink} target="_blank" key={index}>
             <div>
               <Image
-                src={`/images/${item.img}.png`}
+                src={`/images/dp/${item.img}.png`}
                 alt={item.name}
                 width={250}
                 height={250}
@@ -77,7 +77,7 @@ const page = () => {
             // <Link href={item.llink} target="_blank" key={index}>
             <div>
               <Image
-                src={`/images/${item.img}.png`}
+                src={`/images/dp/${item.img}.png`}
                 alt={item.name}
                 width={250}
               height={250}
@@ -98,7 +98,7 @@ const page = () => {
             // <Link href={item.llink} target="_blank" key={index}>
             <div>
               <Image
-                src={`/images/${item.img}.png`}
+                src={`/images/dp/${item.img}.png`}
                 alt={item.name}
                 width={250}
               height={250}
@@ -119,7 +119,7 @@ const page = () => {
             // <Link href={item.llink} target="_blank" key={index}>
             <div>
               <Image
-                src={`/images/${item.img}.png`}
+                src={`/images/dp/${item.img}.png`}
                 alt={item.name}
                 width={250}
                 height={250}
@@ -140,7 +140,7 @@ const page = () => {
             // <Link href={item.llink} target="_blank" key={index}>
             <div>
               <Image
-                src={`/images/${item.img}.png`}
+                src={`/images/dp/${item.img}.png`}
                 alt={item.name}
                 width={250}
               height={250}
@@ -161,7 +161,7 @@ const page = () => {
             // <Link href={item.llink} target="_blank" key={index}>
             <div>
               <Image
-                src={`/images/${item.img}.png`}
+                src={`/images/dp/${item.img}.png`}
                 alt={item.name}
                 width={250}
               height={250}
