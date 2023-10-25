@@ -9,72 +9,72 @@ const homeImages = [
   {
     name: "image0",
     handle: "0",
-    url:''
+    url:'/projects/juhi'
   },
   {
     name: "image1",
     handle: "1",
-    url:''
+    url:'/projects/arshavi'
   },
   {
     name: "image2",
     handle: "2",
-    url:''
+    url:'/projects/puma'
   },
   {
     name: "image3",
     handle: "3",
-    url:''
+    url:'/projects/gabbar'
   },
   {
     name: "image4",
     handle: "4",
-    url:''
+    url:'/projects/karda'
   },
   {
     name: "image5",
     handle: "5",
-    url:''
+    url:'/projects/g20'
   },
   {
     name: "image6",
     handle: "6",
-    url:''
+    url:'/projects/vrkp'
   },
   {
     name: "image7",
     handle: "7",
-    url:''
+    url:'/projects/falcons'
   },
   {
     name: "image8",
     handle: "8",
-    url:''
+    url:'/projects/syan'
   },
   {
     name: "image9",
     handle: "9",
-    url:''
+    url:'/projects/vinworld'
   },
   {
     name: "image10",
     handle: "10",
-    url:''
+    url:'/projects/performance'
   },
   {
     name: "image11",
     handle: "11",
-    url:''
+    url:'/projects/banerji'
   },
   {
     name: "image12",
     handle: "12",
-    url:''
+    url:'/projects/aadya'
   },
   {
     name: "image13",
     handle: "13",
-    url:''
+    url:'/projects/performance'
   },
 ];
 

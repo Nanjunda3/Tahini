@@ -13,9 +13,9 @@ export default function Navbar() {
   return (
     <div>
       <nav className="w-screen bg-[#181615]">
-        <div className="justify-between px-4 w-screen lg:w-screen md:items-center md:flex md:px-8">
+        <div className="justify-between px-4 w-screen lg:w-screen md:items-center md:flex md:px-8 font-[Inter]">
           <div>
-            <div className="flex items-center w-full justify-between py-3 md:py-5 md:block">
+            <div className="flex items-center w-full justify-between py-3 md:py-5 md:block font-[Inter]">
               <a href="/">
                 <Image
                   src={LogoTahini}
@@ -71,17 +71,17 @@ export default function Navbar() {
               <ul className="items-center justify-between space-y-8 lg:gap-9 md:flex md:space-x-6 md:space-y-0">
                 <li className="text-[#29ADE3] font-semibold">
                   <Link legacyBehavior href="/">
-                    <a>HOME</a>
+                    <a className="font-[Inter]">HOME</a>
                   </Link>
                 </li>
                 <li className="text-[#29ADE3] font-semibold">
                   <Link legacyBehavior href="/about">
-                    <a>ABOUT</a>
+                    <a className="font-[Inter]">ABOUT</a>
                   </Link>
                 </li>
                 <li className="text-[#29ADE3] font-semibold">
                   <Link legacyBehavior href="/teams">
-                    <a>TEAM</a>
+                    <a className="font-[Inter]">TEAM</a>
                   </Link>
                 </li>
               </ul>
