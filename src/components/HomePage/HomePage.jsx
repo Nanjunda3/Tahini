@@ -9,7 +9,7 @@ export default function HomePage({ mousePosition, handle, url }) {
   return (
     <div className={styles.homeimages}>
       <div className={styles.imageContainer}>
-        <Image src={`/img/${handle}/bg.png`} alt="image" fill />
+        <Image style={styles.imgSS} src={`/img/${handle}/bg.png`} alt="image" fill/>
       </div>
       <motion.div className={styles.vignette} style={{ x, y }}>
         <div className="w-60">
