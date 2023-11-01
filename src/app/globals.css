@@ -7,6 +7,7 @@ body {
   height: 100vh;
   background-color: black;
   color: white;
+  margin: 0 ;
 }
 
 main {
@@ -23,7 +24,6 @@ main {
   /* background-color: #59EFCB;  */
   grid-row-start: 1;
   grid-column-start: 1;
-
   grid-row-end: 2;
   grid-column-end: 2;
 }
@@ -31,7 +31,6 @@ main {
   /* background-color: #BDCBA5;  */
   grid-row-start: 1;
   grid-column-start: 2;
-
   grid-row-end: 2;
   grid-column-end: 3;
 }
@@ -39,7 +38,6 @@ main {
   /* background-color: #58876D;  */
   grid-row-start: 2;
   grid-column-start: 1;
-
   grid-row-end: 3;
   grid-column-end: 3;
 }
@@ -103,15 +101,14 @@ main {
   width: 12vw !important;
   height: 12vw !important;
 }
+
 .style_homeimages__HgYmP:nth-child(5) .style_imageContainer__O8s_l{
-width: 450px;
+width: 506px;
 justify-self: end;
-/* height: 500px; */
 }
+
 .style_homeimages__HgYmP:nth-child(5){
-width: 450px;
-justify-self: end;
-/* height: 500px; */
+width: 576px;
 }
 
 .style_homeimages__HgYmP:nth-child(12){

@@ -9,18 +9,18 @@ const Footer = () => {
     <div className="mt-20 mb-8">
       <h1 className="text-2xl text-center font-bold text-white font-[Inter]">NOT SURE HOW TO GET STARTED? LET US GET YOU HERE</h1>
       <div className="flex justify-center items-center flex-col gap-2 mt-6">
-        <div className="flex justify-center items-center flex-col gap-2">
+        <div className="flex flex-col justify-center items-center xl:flex-row gap-2">
           <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]" type="text" placeholder="NAME" />
           <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]" type="text" placeholder="MOBILE" />
         </div>
-        <input className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]" type="email" placeholder="EMAIL" />
+        <input className=" xl:w-[670px] w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]" type="email" placeholder="EMAIL" />
         <input
-        className="w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]"
+        className=" xl:w-[670px] w-[330px] h-11 px-4 text-black bg-[#181615] border border-gray-400 font-[Inter]"
           type="text"
           placeholder="WHAT WOULD YOU LIKE TO KNOW MORE ABOUT"
         />
       </div>
-      <div className="flex gap-4 mx-6 mt-4">
+      <div className="xl:w-[820px] justify-center flex gap-4 mx-6 mt-4">
         <Image 
         src={IMGL1}
         width={26}
