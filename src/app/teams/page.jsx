@@ -13,11 +13,12 @@ const page = () => {
   const indiaData = data.india;
   const emaData = data.ema;
   const talentedPartnersData = data.talentedPartners;
+
   return (
     <div>
       <div className="w-screen flex items-center justify-center px-[16px] ">
         {/* {founderData.map((item, index) => (
-        // <Link href={item.llink} target="_blank" key={index}>
+        // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
           <div>
             <Image
               src={`/images/${item.img}.png`}
@@ -31,29 +32,35 @@ const page = () => {
         // </Link>
       ))} */}
 
-        <div className="flex flex-col items-center justify-center w-screen">
+
+        <div className="w-screen flex items-center justify-center flex-col">
           <div className="">
             <h1 className="text-[30px] text-[#8D8383] font-bold text-center my-[16px] font-[Inter]">
               OUR TEAM
             </h1>
 
             {founderData.map((item, index) => (
-              // <Link href={item.llink} target="_blank" key={index}>
-              <div className="relative mb-4">
+              // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
+              <div className="mb-4 relative">
                 <Link
-                  href={`www.linkedin.com/${item.llink}`}
-                  className="absolute bottom-20 right-5"
+                  href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                  className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
                 >
                   <Image src={`/images/linkedin.png`} width={24} height={24} />
                 </Link>
                 <div>
-                  <Image
-                    src={`/images/dp/${item.img}.png`}
-                    alt={item.name}
-                    width={250}
-                    height={250}
-                  />
+                  <Link
+                    href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                    target={item.llink ? "_blank" : "_self"}
+                  >
 
+                    <Image
+                      src={`/images/dp/${item.img}.png`}
+                      alt={item.name}
+                      width={250}
+                      height={250}
+                    />
+                  </Link>
                   <div className="mt-4">
                     <p className="text-[#29ADE3]">{item.name}</p>
                     <p className="text-[#29ADE3]">{item.about}</p>
@@ -85,11 +92,11 @@ const page = () => {
             </h2>
             <div className="md:flex md:flex-row md:gap-8">
               {uaeData.map((item, index) => (
-                // <Link href={item.llink} target="_blank" key={index}>
-                <div className="relative mb-6">
+                // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
+                <div className="mb-6 relative">
                   <Link
-                    href={`www.linkedin.com/${item.llink}`}
-                    className="absolute bottom-20 right-5"
+                    href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -98,12 +105,17 @@ const page = () => {
                     />
                   </Link>
                   <div>
-                    <Image
-                      src={`/images/dp/${item.img}.png`}
-                      alt={item.name}
-                      width={250}
-                      height={250}
-                    />
+                    <Link
+                      href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                      target={item.llink ? "_blank" : "_self"}
+                    >
+                      <Image
+                        src={`/images/dp/${item.img}.png`}
+                        alt={item.name}
+                        width={250}
+                        height={250}
+                      />
+                    </Link>
                     <div className="mt-4">
                       <p className="text-[#29ADE3]">{item.name}</p>
                       <p className="text-[#29ADE3]">{item.about}</p>
@@ -120,11 +132,11 @@ const page = () => {
             </h2>
             <div className="md:flex md:flex-row md:gap-8">
               {singaporeData.map((item, index) => (
-                // <Link href={item.llink} target="_blank" key={index}>
-                <div className="relative mt-4 mb-6">
+                // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
+                <div className="mb-6 mt-4 relative">
                   <Link
-                    href={`www.linkedin.com/${item.llink}`}
-                    className="absolute bottom-20 right-5"
+                    href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -133,12 +145,17 @@ const page = () => {
                     />
                   </Link>
                   <div>
-                    <Image
-                      src={`/images/dp/${item.img}.png`}
-                      alt={item.name}
-                      width={250}
-                      height={250}
-                    />
+                    <Link
+                      href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                      target={item.llink ? "_blank" : "_self"}
+                    >
+                      <Image
+                        src={`/images/dp/${item.img}.png`}
+                        alt={item.name}
+                        width={250}
+                        height={250}
+                      />
+                    </Link>
                     <div className="mt-4">
                       <p className="text-[#29ADE3]">{item.name}</p>
                       <p className="text-[#29ADE3]">{item.about}</p>
@@ -155,11 +172,11 @@ const page = () => {
             </h2>
             <div className="md:flex md:flex-row md:gap-8 md:flex-wrap md:justify-center">
               {indiaData.map((item, index) => (
-                // <Link href={item.llink} target="_blank" key={index}>
-                <div className="relative mt-4 mb-6">
+                // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
+                <div className="mb-6 mt-4 relative">
                   <Link
-                    href={`www.linkedin.com/${item.llink}`}
-                    className="absolute bottom-20 right-5"
+                    href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -168,12 +185,17 @@ const page = () => {
                     />
                   </Link>
                   <div>
-                    <Image
-                      src={`/images/dp/${item.img}.png`}
-                      alt={item.name}
-                      width={250}
-                      height={250}
-                    />
+                    <Link
+                      href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                      target={item.llink ? "_blank" : "_self"}
+                    >
+                      <Image
+                        src={`/images/dp/${item.img}.png`}
+                        alt={item.name}
+                        width={250}
+                        height={250}
+                      />
+                    </Link>
                     <div className="mt-4">
                       <p className="text-[#29ADE3]">{item.name}</p>
                       <p className="text-[#29ADE3]">{item.about}</p>
@@ -188,13 +210,13 @@ const page = () => {
             <h2 className="text-[28px] text-[#8D8383] font-bold text-center my-[16px] font-[Inter]">
               EXPERIENTIAL MARKETING & AUGMENTED REALITY
             </h2>
-            <div className="flex flex-col items-center justify-center md:flex md:flex-row md:gap-8 md:mt-6 md:justify-center">
+            <div className="md:flex md:flex-row md:gap-8 md:mt-6 md:justify-center flex items-center justify-center flex-col">
               {emaData.map((item, index) => (
-                // <Link href={item.llink} target="_blank" key={index}>
-                <div className="relative mt-4 mb-6">
+                // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
+                <div className="mb-6 mt-4 relative">
                   <Link
-                    href={`www.linkedin.com/${item.llink}`}
-                    className="absolute bottom-14 right-5"
+                    href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                    className="bottom-14 right-5 absolute" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -203,12 +225,17 @@ const page = () => {
                     />
                   </Link>
                   <div>
-                    <Image
-                      src={`/images/dp/${item.img}.png`}
-                      alt={item.name}
-                      width={250}
-                      height={250}
-                    />
+                    <Link
+                      href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                      target={item.llink ? "_blank" : "_self"}
+                    >
+                      <Image
+                        src={`/images/dp/${item.img}.png`}
+                        alt={item.name}
+                        width={250}
+                        height={250}
+                      />
+                    </Link>
                     <div className="mt-4">
                       <p className="text-[#29ADE3]">{item.name}</p>
                       <p className="text-[#29ADE3]">{item.about}</p>
@@ -223,13 +250,13 @@ const page = () => {
             <h2 className="text-[28px] text-[#8D8383] font-bold text-center my-[16px] md:px-[60px] font-[Inter]">
               TALENTED PARTNERS
             </h2>
-            <div className="flex flex-wrap items-center justify-center md:grid md:grid-cols-3 md:gap-10">
+            <div className="md:grid md:grid-cols-3 md:gap-10 flex items-center justify-center flex-wrap">
               {talentedPartnersData.map((item, index) => (
-                // <Link href={item.llink} target="_blank" key={index}>
-                <div className="relative mt-4 mb-6">
+                // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
+                <div className="mb-6 mt-4 relative">
                   <Link
-                    href={`www.linkedin.com/${item.llink}`}
-                    className="absolute bottom-20 right-5"
+                    href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -238,12 +265,17 @@ const page = () => {
                     />
                   </Link>
                   <div>
-                    <Image
-                      src={`/images/dp/${item.img}.png`}
-                      alt={item.name}
-                      width={250}
-                      height={250}
-                    />
+                    <Link
+                      href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
+                      target={item.llink ? "_blank" : "_self"}
+                    >
+                      <Image
+                        src={`/images/dp/${item.img}.png`}
+                        alt={item.name}
+                        width={250}
+                        height={250}
+                      />
+                    </Link>
                     <div className="mt-4">
                       <p className="text-[#29ADE3]">{item.name}</p>
                       <p className="text-[#29ADE3]">{item.about}</p>
