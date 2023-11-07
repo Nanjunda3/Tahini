@@ -16,7 +16,7 @@ const page = () => {
         <>
         
         <Navbar/>
-        <div className="flex items-center justify-center mt-10 h-96 w-screen">
+        <div className="flex items-center justify-center w-screen mt-10 h-96">
         {/* <Image
             src={`/images/lips.png`}
             alt={lipsData.name}
@@ -44,10 +44,10 @@ const page = () => {
                 ))}
             </div>
         </div>
-        <div className='w-screen flex items-center justify-center'>
+        <div className='flex items-center justify-center w-screen'>
             <ContactUs />
         </div>
-        <div>
+        <div >
         <Footer />
         </div>
         </>

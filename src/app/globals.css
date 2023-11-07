@@ -52,7 +52,9 @@ main {
   width: 32vw;
 }
 .style_homeimages__HgYmP:nth-child(4) .style_vignette__SZL3J {
-  width: 32vw;
+  width: 40vw;
+  margin-left: 1px;
+  margin-top:27px ;
 }
 
 .style_homeimages__HgYmP:nth-child(4) {
@@ -98,8 +100,9 @@ main {
 }
 
 .style_homeimages__HgYmP:nth-child(13) .style_vignette__SZL3J{
-  width: 12vw !important;
-  height: 12vw !important;
+  width: 25vw !important;
+  height: 25vw !important;
+  margin-left: 180px;
 }
 
 .style_homeimages__HgYmP:nth-child(5) .style_imageContainer__O8s_l{
@@ -129,7 +132,7 @@ width: 430px;
   grid-column-start: 1;
   grid-row-end: 6;
   grid-column-end: 2;
-  width: 60%;
+  width: 100%;
 }
 
 .style_homeimages__HgYmP:nth-child(8) {
@@ -212,13 +215,15 @@ width: 430px;
   }
 
   .style_homeimages__HgYmP:nth-child(9) .style_vignette__SZL3J {
+    margin: 50px;
     width: 33vw;
   }
   .style_homeimages__HgYmP:nth-child(10) .style_vignette__SZL3J {
     width: 33vw;
   }
   .style_homeimages__HgYmP:nth-child(11) .style_vignette__SZL3J {
-    width: 89vw;
+    width: 59vw;
+   
   }
 
 

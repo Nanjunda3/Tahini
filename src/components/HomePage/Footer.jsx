@@ -7,6 +7,9 @@ import IMGL2 from "../../../public/images/lin.png"
 const Footer = () => {
   return (
     <div className="mt-20 mb-8">
+     <div>
+      
+     </div>
       <h1 className="text-2xl text-center font-bold text-white font-[Inter]">NOT SURE HOW TO GET STARTED? LET US GET YOU HERE</h1>
       <div className="flex flex-col items-center justify-center gap-2 mt-6">
         <div className="flex flex-col items-center justify-center gap-2 xl:flex-row">
@@ -20,7 +23,7 @@ const Footer = () => {
           placeholder="WHAT WOULD YOU LIKE TO KNOW MORE ABOUT"
         />
       </div>
-      <div className="flex justify-center gap-4 mx-6 mt-4 xl:w-screen xl:justify-center md:justify-center">
+      <div className="flex justify-center gap-4 pb-10 mx-6 mt-4 xl:w-screen xl:justify-center md:justify-center" >
         <Image 
         src={IMGL1}
         width={26}

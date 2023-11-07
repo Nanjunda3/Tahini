@@ -1,8 +1,8 @@
 .homeimages {
         height: 100%;
         width: 100%;
-        clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 0);
-    // clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        // clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
     
     .imageContainer {
         width: 700px;
@@ -33,18 +33,24 @@
 @media only screen and (max-width: 600px) {
     .homeimages {
         height: 100%;
-        width: 100%;
+        width: 100vw !important;
         // clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 0);
     // clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    overflow: hidden;
+
+    
+   
     
     .imageContainer {
         width: 100vw;
         height: 400px;
         position: relative;
+       
     
         img {
-            width: 100%;
-            object-fit: contain;
+            width: 100vw !important;
+            // object-fit: contain;
+            padding: 8px;
         }
     }
     .vignette{
