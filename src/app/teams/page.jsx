@@ -33,7 +33,7 @@ const page = () => {
       ))} */}
 
 
-        <div className="w-screen flex items-center justify-center flex-col">
+        <div className="flex flex-col items-center justify-center w-screen">
           <div className="">
             <h1 className="text-[30px] text-[#8D8383] font-bold text-center my-[16px] font-[Inter]">
               OUR TEAM
@@ -41,10 +41,10 @@ const page = () => {
 
             {founderData.map((item, index) => (
               // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
-              <div className="mb-4 relative">
+              <div className="relative mb-4">
                 <Link
                   href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
-                  className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
+                  className="absolute bottom-20 right-5" target={item.llink ? "_blank" : "_self"}
                 >
                   <Image src={`/images/linkedin.png`} width={24} height={24} />
                 </Link>
@@ -93,10 +93,10 @@ const page = () => {
             <div className="md:flex md:flex-row md:gap-8">
               {uaeData.map((item, index) => (
                 // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
-                <div className="mb-6 relative">
+                <div className="relative mb-6">
                   <Link
                     href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
-                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
+                    className="absolute bottom-20 right-5" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -133,10 +133,10 @@ const page = () => {
             <div className="md:flex md:flex-row md:gap-8">
               {singaporeData.map((item, index) => (
                 // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
-                <div className="mb-6 mt-4 relative">
+                <div className="relative mt-4 mb-6">
                   <Link
                     href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
-                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
+                    className="absolute bottom-20 right-5" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -173,10 +173,10 @@ const page = () => {
             <div className="md:flex md:flex-row md:gap-8 md:flex-wrap md:justify-center">
               {indiaData.map((item, index) => (
                 // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
-                <div className="mb-6 mt-4 relative">
+                <div className="relative mt-4 mb-6">
                   <Link
                     href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
-                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
+                    className="absolute bottom-20 right-5" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -210,13 +210,13 @@ const page = () => {
             <h2 className="text-[28px] text-[#8D8383] font-bold text-center my-[16px] font-[Inter]">
               EXPERIENTIAL MARKETING & AUGMENTED REALITY
             </h2>
-            <div className="md:flex md:flex-row md:gap-8 md:mt-6 md:justify-center flex items-center justify-center flex-col">
+            <div className="flex flex-col items-center justify-center md:flex md:flex-row md:gap-8 md:mt-6 md:justify-center">
               {emaData.map((item, index) => (
                 // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
-                <div className="mb-6 mt-4 relative">
+                <div className="relative mt-4 mb-6">
                   <Link
                     href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
-                    className="bottom-14 right-5 absolute" target={item.llink ? "_blank" : "_self"}
+                    className="absolute bottom-14 right-5" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -250,13 +250,13 @@ const page = () => {
             <h2 className="text-[28px] text-[#8D8383] font-bold text-center my-[16px] md:px-[60px] font-[Inter]">
               TALENTED PARTNERS
             </h2>
-            <div className="md:grid md:grid-cols-3 md:gap-10 flex items-center justify-center flex-wrap">
+            <div className="flex flex-wrap items-center justify-center md:grid md:grid-cols-3 md:gap-10">
               {talentedPartnersData.map((item, index) => (
                 // <Link href={item.llink} target={item.llink ? "_blank" : "_self"} key={index}>
-                <div className="mb-6 mt-4 relative">
+                <div className="relative mt-4 mb-6">
                   <Link
                     href={item.llink ? `https://www.linkedin.com/${item.llink}` : ""}
-                    className="bottom-20 right-5 absolute" target={item.llink ? "_blank" : "_self"}
+                    className="absolute bottom-20 right-5" target={item.llink ? "_blank" : "_self"}
                   >
                     <Image
                       src={`/images/linkedin.png`}
@@ -294,3 +294,6 @@ const page = () => {
 };
 
 export default page;
+
+
+// hi message 
