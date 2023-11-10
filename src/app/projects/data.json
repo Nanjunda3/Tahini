@@ -234,13 +234,8 @@
     {
         "id":"12",
         "projectname":"SOCIAL MEDIA - LINKEDIN | FACEBOOK | INSTAGRAM",
-        "image":"11",
-        "details":{
-            "clientname":"TICE",
-            "industry":"Media",
-            "clientbrief":"LinkedIn Content Engagement",
-            "finalengagement":"Monthly LinkedIn content creation and post uploads"
-        },
+      
+       
         "images": [
             {
                 "urls": [
@@ -309,7 +304,7 @@
         "images": [
             {
                 "urls": [
-                    "img16/g20.png"
+                    "img16/1.mp4"
                     
                 ]
             }
@@ -317,6 +312,26 @@
     },
     {
         "id":"16",
+        "projectname":"BRANDING AND WEB DESIGN",
+        "image":"10",
+        "details":{
+            "clientname":"S.K.Banerji",
+            "partner":"Craftech 360",
+            "industry":"Consulting",
+            "clientbrief":" Brand Identity, New Website ",
+            "finalengagement":"New Brand Logo, Stationery Design, Brand Manual, New Website Content, Design & Development including Bot"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img17/1.png",
+                    "img17/2.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"17",
         "projectname":"INTERACTIVE DISPLAY",
         "image":"13",
         "details":{
@@ -326,29 +341,49 @@
             "clientbrief":"",
             "finalengagement":"Interactive Product Display"
         },
+
         "images": [
             {
                 "urls": [
-                    "img17/1.png"
+                    "img17/1.mp4"
                 ]
             }
         ]
     },
     {
-        "id":"17",
-        "projectname":"INTERACTIVE DISPLAY",
-        "image":"14",
+        "id":"18",
+        "projectname":"BRAND IDENTITY",
+        "image":"2",
         "details":{
-            "clientname":"Puma",
-            "partner":"Craftech 360",
-            "industry":"Atheleisure",
-            "clientbrief":"",
-            "finalengagement":"Interactive Product Display"
+            "clientname":"Aadya",
+            "industry":" CSR – Public Human Milk Bank",
+            "clientbrief":"New Brand Identity & Brochure",
+            "finalengagement":"Brand Logo & Brochure"
         },
         "images": [
             {
                 "urls": [
-                    "img17/1.png"
+                    "img12/1.png",
+                    "img12/2.png"
+                ]
+            }
+        ]
+    },
+    {
+        "id":"19",
+        "projectname":"COMPUTER GENERATED IMAGERY (CGI)",
+        "image":"14",
+        "details":{
+            "clientname":"Danube Properties",
+            "partner":"",
+            "industry":"Real Estate Developer",
+            "clientbrief":"To create engaging viral worthy content for social media",
+            "finalengagement":"Reel for Instagram using Computer Generated Imagery (CGI)"
+        },
+        "images": [
+            {
+                "urls": [
+                    "img15/1.mp4"
                 ]
             }
         ]

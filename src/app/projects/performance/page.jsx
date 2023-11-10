@@ -33,7 +33,7 @@ const page = () => {
               //     height={550}
               //     width={550}
               //   />
-              <div key={item.id} className="w-[300px] md:w-screen md:justify-center">
+              <div key={item.id} className="w-[400px]  md:justify-center">
                 <Image
                   // Use index as the key for the Image components
                   src={`/PBottomImg/img11/p1.png`} // Concatenate subfolder name
@@ -41,7 +41,7 @@ const page = () => {
                   width={550}
                   className="my-4 mx-auto md:justify-center md:w-[700px]"
                 />{" "}
-                <div className="mt-16 md:w-screen">
+                <div className="mt-16 md:justify-center md:items-center w-[400px]">
                     <h2 className="text-center">OUR CLIENTELE</h2>
                   {item.urls.map((url, index) => (
                     <Image
@@ -49,7 +49,7 @@ const page = () => {
                       src={`/PBottomImg/${url}`} // Concatenate subfolder name
                       height={550}
                       width={550}
-                      className="my-4 md:w-screen"
+                      className="my-4 "
                     />
                   ))}
                 </div>

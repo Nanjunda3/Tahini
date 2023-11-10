@@ -12,12 +12,12 @@ const page = () => {
       {/* <Link href='/projects'>projects</Link>
         <h2>{projects.details.industry}</h2>
         <p>{projects.projectname}</p> */}
-      <div className="w-screen">
-        <h1 className="xl:text-[30px] text-[20px] px-8 text-[#8D8383] font-bold text-center my-[16px]">
+      <div className="w-screen ">
+      <h1 className="xl:text-[30px] text-[20px] md:text-[25px] px-8 text-[#8D8383] font-bold text-center my-[16px] md:mt-[60px]">
           {projects.projectname}
         </h1>
-        <div className=" w-screen flex flex-col justify-center xl:flex-row items-center xl:justify-center xl:items-center xl:gap-10">
-          <div className="my-5">
+        <div className="flex flex-col items-center justify-center w-screen xl:flex-row xl:justify-center xl:items-center xl:gap-10 md:justify-center md:items-center md:mt-12 md:flex-row ">
+          <div className="my-5 md:w-80">
             <Image
               src={`/images/projectsLogo/${projects.image}.png`}
               width={250}
@@ -53,7 +53,7 @@ const page = () => {
             </p>
           </div>
         </div>
-        <div className="flex justify-center items-center mt-10">
+        <div className="flex items-center justify-center mt-10">
           {projectsD.map((item) => {
             return (
               //   <Image
@@ -61,7 +61,7 @@ const page = () => {
               //     height={550}
               //     width={550}
               //   />
-              <div key={item.id} className="w-[300px]">
+              <div key={item.id} className="w-[700px]">
                 {" "}
                 {item.urls.map((url, index) => (
                   <Image
@@ -69,7 +69,7 @@ const page = () => {
                     src={`/PBottomImg/${url}`} // Concatenate subfolder name
                     height={550}
                     width={550}
-                    className="my-4"
+                    className="my-4 md:w-[700px]"
                   />
                 ))}
               </div>

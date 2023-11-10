@@ -69,12 +69,20 @@ const page = () => {
               <div key={item.id} className="w-[300px] md:w-[700px]">
                 {" "}
                 {item.urls.map((url, index) => (
-                  <Image
+                  // <Image
+                  //   key={index} // Use index as the key for the Image components
+                  //   src={`/PBottomImg/${url}`} // Concatenate subfolder name
+                  //   height={550}
+                  //   width={550}
+                  //   className="my-4 md:w-[700px]"
+                  // />
+                  <video 
+                  
                     key={index} // Use index as the key for the Image components
                     src={`/PBottomImg/${url}`} // Concatenate subfolder name
-                    height={550}
-                    width={550}
-                    className="my-4 md:w-[700px]"
+                   
+                    className="my-4"
+                    autoPlay loop
                   />
                 ))}
               </div>

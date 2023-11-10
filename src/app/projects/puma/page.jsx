@@ -5,7 +5,7 @@ import Image from "next/image";
 
 const page = () => {
   
-  const projects = data[16];
+  const projects = data[17];
   const projectsD = projects.images;
   return (
     <div>
@@ -65,12 +65,21 @@ const page = () => {
               <div key={item.id} className="w-[300px] md:w-[700px]">
                 {" "}
                 {item.urls.map((url, index) => (
-                  <Image
+                  // <Image
+                  //   key={index} // Use index as the key for the Image components
+                  //   src={`/PBottomImg/${url}`} // Concatenate subfolder name
+                  //   height={550}
+                  //   width={550}
+                  //   className="my-4 md:w-[700px] md:h-[500px]"
+                  // />
+                  // <iframe autoPlay width="560" height="315" src="https://www.youtube.com/embed/jbpY8COnBg8?si=Vd0kQ8OVlr2BGxKg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <video 
+                  
                     key={index} // Use index as the key for the Image components
                     src={`/PBottomImg/${url}`} // Concatenate subfolder name
-                    height={550}
-                    width={550}
-                    className="my-4 md:w-[700px] md:h-[500px]"
+                   
+                    className="my-4"
+                    autoPlay loop
                   />
                 ))}
               </div>

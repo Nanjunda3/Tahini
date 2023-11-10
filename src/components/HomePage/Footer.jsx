@@ -12,28 +12,15 @@ const Map2 = "/images/flag3.png";
 const Mail = "/images/mail.png";
 const Pin = "/images/mappin.png";
 
-import ContactUs from "@/components/ContatctUs";
+// import ContactUs from "@/components/ContatctUs";
 
 const Footer = () => {
-  const [isContactVisible, setIsContactVisible] = useState(true);
-
-  useEffect(() => {
-    // List of page paths where you want to hide the ContactUs component
-    const pagesToHideContact = ['/about', '/teams'];
-
-    // Your condition to hide or unhide the ContactUs component based on the current page
-    const isPageToHide = pagesToHideContact.includes(window.location.pathname);
-    setIsContactVisible(!isPageToHide);
-  }, []);
+  
 
   
   return (
-    <>{isContactVisible && (
-      <div className="">
-        <ContactUs isHome={true} />
-      </div>
-    )}
-      <div className="mt-20 mb-8" >
+    
+      <div className="pb-10 mt-20" >
         <h1 className="text-2xl text-center font-bold text-white font-[Inter]">NOT SURE HOW TO GET STARTED? LET US GET YOU HERE</h1>
         <div className="flex flex-col items-center justify-center gap-2 mt-6">
           <div className="flex flex-col items-center justify-center gap-2 xl:flex-row">
@@ -58,7 +45,7 @@ const Footer = () => {
             height={26}
             alt="Picture of the author" />
         </div>
-      </div></>
+      </div>
   );
 };
 

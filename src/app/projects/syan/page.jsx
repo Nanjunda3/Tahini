@@ -16,7 +16,7 @@ const page = () => {
       <h1 className="xl:text-[30px] text-[20px] md:text-[25px] px-8 text-[#8D8383] font-bold text-center my-[16px] md:mt-[60px]">
           {projects.projectname}
         </h1>
-        <div className="flex flex-col items-center justify-center w-screen xl:flex-row xl:justify-center xl:items-center xl:gap-10 md:justify-center md:items-center md:mt-0 md:flex-row ">
+        <div className="flex flex-col items-center justify-center w-screen md:flex-row xl:flex-row xl:justify-center xl:items-center xl:gap-10 md:gap-10 md:justify-center md:items-center md:mt-12">
           <div className="my-5 md:w-96">
             <Image
               src={`/images/projectsLogo/${projects.image}.png`}
@@ -26,7 +26,7 @@ const page = () => {
             />
           </div>
 
-          <div className="w-96  md:text-[14px]">
+          <div className="w-80   md:text-[14px]">
             <p className="font-bold">
               Client Name:
               <span className="font-normal">

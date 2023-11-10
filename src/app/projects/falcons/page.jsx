@@ -18,11 +18,12 @@ const page = () => {
         </h1>
         <div className="flex flex-col items-center justify-center w-screen xl:flex-row xl:justify-center xl:items-center xl:gap-10 md:justify-center md:items-center md:mt-12 md:flex-row ">
           <div className="my-5 md:w-96">
-            <Image
-              src={`/images/projectsLogo/${projects.image}.png`}
+            <video
+              src={`/images/projectsLogo/${projects.image}.mp4`}
               width={250}
               height={250}
               className="md:w-[350px] md:h-[200px]"
+              autoPlay
             />
           </div>
 

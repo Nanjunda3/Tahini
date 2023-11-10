@@ -4,6 +4,7 @@ import HomePage from "@/components/HomePage/HomePage";
 import Lenis from "@studio-freight/lenis";
 import { useEffect, useState } from "react";
 import { useSpring } from "framer-motion";
+import ContactUs from "@/components/ContatctUs";
 import Footer from "@/components/HomePage/Footer";
 import Navbar from "@/components/HomePage/Navbar";
 const homeImages = [
@@ -48,9 +49,9 @@ const homeImages = [
     url:'/projects/falcons'
   },
   {
-    name: "image8",
+    name: "image15",
     handle: "8",
-    url:'/projects/syan'
+    url:'/projects/cgi'
   },
   {
     name: "image9",
@@ -75,7 +76,12 @@ const homeImages = [
   {
     name: "image13",
     handle: "13",
-    url:'/projects/performance'
+    url:'/projects/social'
+  },
+  {
+    name: "image8",
+    handle: "14",
+    url:'/projects/syan'
   },
 ];
 
@@ -124,7 +130,9 @@ export default function Home() {
             <HomePage mousePosition={mousePosition} handle={handle} key={i} url={url}/>
           );
         })}
+         
       </main>
+      <ContactUs isHome={true} />
       <Footer />
     </div>
   );
