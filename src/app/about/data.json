@@ -1,87 +1,98 @@
 {
-    "aboutText":"We’re an integrated marketing agency that brands hire when design and content are the figureheads & are desperate to give their customers an immersive experience of their brands. Conceived in Bangalore & offices in Singapore & UAE, we are a crew of value-led artists, designers, content creators and innovators with deep channel expertise and result-oriented execution at the centre of everything we do. Our communication services are blatant and customer-driven. We have strived to be the team that we are today - adding one expert at a time. Our integrated approach helps organisations reach their full potential. We are in constant pursuit to unlock the ingredients that make a brand desirable and impactful.",
+    "service": {
+        "svc1": "BRANDING & STRATEGY",
+        "svc2": "EXPERENTIAL MARKETING",
+        "svc3": "DIGITAL PLANNING",
+        "svc4": "UI & UX DESIGN",
+        "svc5": "AUGMENTED REALITY",
+        "svc6": "PHYGITAL ACTIVATIONS",
+        "svc7": "HOLOGRAM PORTALS",
+        "svc8": "LEAD GENERATION"
+    },
+    "aboutText_1": "We’re an integrated marketing agency that brands hire when design and content are the figureheads & are desperate to give their customers an immersive experience of their brands. Conceived in Bangalore & offices in Singapore & UAE, we are a crew of value-led artists, designers, content creators and innovators with deep channel expertise and result-oriented execution at the centre of everything we do. Our communication services are blatant and customer-driven. We have strived to be the team that we are today - adding one expert at a time. Our integrated approach helps organisations reach their full potential. We are in constant pursuit to unlock the ingredients that make a brand desirable and impactful.",
+    "aboutText_2": "Our communication services are blatant and customer-driven. We have strived to be the team that we are today - adding one expert at a time. Our integrated approach helps organisations reach their full potential. We are in constant pursuit to unlock the ingredients that make a brand desirable and impactful. ",
     "creativeSuite": [
         {
             "name": "Instagram",
-            "logoLink":"insta"
+            "logoLink": "insta"
         },
         {
             "name": "facebook",
-            "logoLink":"facebook"
+            "logoLink": "facebook"
         },
         {
             "name": "LinkedIn",
-            "logoLink":"linkedin"
+            "logoLink": "linkedin"
         },
         {
             "name": "Google",
-            "logoLink":"google"
+            "logoLink": "google"
         },
         {
             "name": "sendinblue",
-            "logoLink":"sendinblue"
+            "logoLink": "sendinblue"
         },
         {
             "name": "mailchimp",
-            "logoLink":"mailchimp"
+            "logoLink": "mailchimp"
         },
         {
             "name": "goodleAds",
-            "logoLink":"googleads"
+            "logoLink": "googleads"
         },
         {
             "name": "adobe",
-            "logoLink":"adobe"
+            "logoLink": "adobe"
         },
         {
             "name": "blender",
-            "logoLink":"blender"
+            "logoLink": "blender"
         },
         {
             "name": "coreldraw",
-            "logoLink":"coreldraw"
+            "logoLink": "coreldraw"
         },
         {
             "name": "figma",
-            "logoLink":"figma"
+            "logoLink": "figma"
         },
         {
             "name": "agilecrm",
-            "logoLink":"agilecrm"
+            "logoLink": "agilecrm"
         },
         {
             "name": "freshworks",
-            "logoLink":"freshworks"
+            "logoLink": "freshworks"
         },
         {
             "name": "hootsuite",
-            "logoLink":"hootsuite"
+            "logoLink": "hootsuite"
         },
         {
             "name": "reactjs",
-            "logoLink":"react"
+            "logoLink": "react"
         },
         {
             "name": "webflow",
-            "logoLink":"webflow"
+            "logoLink": "webflow"
         },
         {
             "name": "wordpress",
-            "logoLink":"wordpress"
+            "logoLink": "wordpress"
         },
         {
             "name": "shopify",
-            "logoLink":"shopify"
+            "logoLink": "shopify"
         },
         {
             "name": "html",
-            "logoLink":"html"
+            "logoLink": "html"
         }
     ],
-    "lips":[
+    "lips": [
         {
-            "name":"lips",
-            "img":"lips"
+            "name": "lips",
+            "img": "lips"
         }
     ]
 }

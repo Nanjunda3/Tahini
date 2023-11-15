@@ -79,7 +79,7 @@ main {
 }
 
 .style_homeimages__HgYmP:nth-child(4) .style_vignette__SZL3J {
-  width: 10vw;
+  width: 20vw;
   margin-left: 1px;
   margin-top: 27px;
 }
@@ -154,7 +154,7 @@ main {
 }
 
 .style_homeimages__HgYmP:nth-child(5) .style_imageContainer__O8s_l {
-  width: 600px;
+  width: 30vw;
   margin-left: 10vw;
 }
 
@@ -176,7 +176,7 @@ main {
 }
 
 .style_homeimages__HgYmP:nth-child(2) .style_imageContainer__O8s_l {
-  width: 830px;
+  width: 800px;
   display: flex;
   margin-left: 7vw;
 
