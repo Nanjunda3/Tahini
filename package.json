@@ -9,18 +9,42 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@emailjs/browser": "^3.11.0",
+    "@react-three/drei": "^9.68.6",
+    "@splinetool/r3f-spline": "^1.0.2",
+    "@splinetool/react-spline": "^2.2.6",
     "@studio-freight/lenis": "^1.0.19",
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@tweenjs/tween.js": "^21.0.0",
+    "axios": "^1.6.1",
+    "bootstrap": "^5.3.0",
+    "emailjs-com": "^3.2.0",
     "framer-motion": "^10.16.4",
     "gsap": "^3.12.2",
     "next": "13.5.4",
+    "nodemailer": "^6.9.7",
     "prop-types": "^15.8.1",
     "react": "^18",
+    "react-bootstrap": "^2.7.4",
     "react-dom": "^18",
-    "sass": "^1.67.0"
+    "react-responsive-carousel": "^3.2.23",
+    "react-router-dom": "^6.11.1",
+    "react-scripts": "5.0.1",
+    "react-three-fiber": "^6.0.13",
+    "reactjs-popup": "^2.0.6",
+    "sass": "^1.67.0",
+    "styled-components": "^5.3.11",
+    "three-csg-ts": "^3.1.13",
+    "three-js-csg": "^72.0.0",
+    "threebsp": "^1.0.4",
+    "web-vitals": "^2.1.4"
   },
   "devDependencies": {
     "autoprefixer": "^10",
     "postcss": "^8",
+    "raw-loader": "^4.0.2",
     "tailwindcss": "^3"
   }
 }

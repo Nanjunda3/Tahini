@@ -54,7 +54,7 @@ const page = () => {
             </p>
           </div>
         </div>
-        <div className="flex items-center justify-center mt-10 md:justify-end">
+        <div className="flex items-center justify-center mt-10 ">
           {projectsD.map((item) => {
             return (
               //   <Image

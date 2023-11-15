@@ -317,7 +317,8 @@ export default function HomePage({ mousePosition, handle, url }) {
 
   const centerCursor = isMobile ? { x: '10%', y: '20%' } : { x, y };
 
-  const isWebM = handle === '6';
+  // const isWebM = handle === '6';
+  const isWebM = ['2','6', '10'].includes(handle);
   const videoRef = useRef();
 
   const handleMouseEnter = () => {
@@ -342,7 +343,7 @@ export default function HomePage({ mousePosition, handle, url }) {
         {isMobile ? (
           <Link href={url}>
             {isWebM ? (
-              <video ref={videoRef} className={styles.imgSS} autoPlay  loop muted id="videotag">
+              <video ref={videoRef} className={styles.imgSS} autoPlay loop muted id="videotag">
                 <source src={`/img/${handle}/bg.webm`} type="video/webm" />
               </video>
             ) : (
@@ -351,16 +352,19 @@ export default function HomePage({ mousePosition, handle, url }) {
           </Link>
         ) : (
           isWebM ? (
-            <video ref={videoRef} className={styles.imgSS} autoPlay  loop muted id="videotag">
+            <video ref={videoRef} className={styles.imgSS}  muted id="videotag">
               <source src={`/img/${handle}/bg.webm`} type="video/webm" />
               Your browser does not support the video tag.
             </video>
           ) : (
-            <Image className={styles.imgSS} src={`/img/${handle}/bg.png`} alt="image" fill />
+            <Image className={styles.imgSS} src={`/img/${handle}/bg.png`} alt="image" fill  />
           )
         )}
+    
       </div>
-      <motion.div className={styles.vignette} style={centerCursor}>
+      <motion.div className={styles.vignette} style={centerCursor}      
+      onMouseOver={handleMouseEnter} 
+      onMouseLeave={handleMouseLeave}>
         <div className="w-60">
           <Link href={url}>
             {handle === '9' ? (
@@ -373,6 +377,8 @@ export default function HomePage({ mousePosition, handle, url }) {
           </Link>
         </div>
       </motion.div>
+
+     
     </div>
   );
 }
