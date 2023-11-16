@@ -7,26 +7,6 @@ import { useRef, useEffect, useState } from 'react';
 import ContactUs from "@/components/ContatctUs";
 import Footer from '@/components/HomePage/Footer';
 import Navbar from '@/components/HomePage/Navbar';
-import Head from 'next/head';
-import * as THREE from 'three';
-
-
-
-
-const AboutPage = () => {
-    useEffect(() => {
-        // Three.js code
-        if (typeof window !== 'undefined') {
-            // Your Three.js code here...
-        }
-
-    }, []); // Empty dependency array ensures useEffect runs once after initial render
-
-    const lipsData = data.lips;
-    const aboutTextData = data.aboutText;
-    const creativeSuiteData = data.creativeSuite;
-
-
 
 const page = () => {
     // const scrollContainerRef = useRef(null);
@@ -136,7 +116,5 @@ const page = () => {
 
 
 }
-}
 
-
-export default AboutPage;
+export default page
